@@ -947,6 +947,20 @@ impact on the reliability of coding results.
 Along with coding reliability, the small N in this experiment acts as a limitation against its reliability. Similarly, the original problem's effect did not 
 reproduce.
 
+## Robustness Check
+
+Performing a robustness check indetified three major areas of change within this project. First, the agent noted that my ratings files 
+(in the `data/coded` folder), indicated "ZK" as the rater for both independent raters. The agent noted to either update the rater initials
+in these files, or note that this was a deviation from my analysis plan (which stated that 2 independent coders would be rating the data,
+not me). I had my colleagues use my computer to rate the data, which is why it noted me as the rater. Therefore, to resolve this issue I
+updated the raters initials in this file.
+
+Second, the agent noted that we did not anaylze 36 participants as the preregisted experiment noted, but instead 35. This is because one
+participant was excluded because their data was uninterpretable. I added this to the "Deviations from the preregistered plan" section.
+
+Finally, the agent was worried that I overstated my claim that the key statistic in this experiment was replicated, so I changed my wording
+in the "Results" section to indicate that this replication was likely an overestimation.
+
 # Phase 2: Extension
 
 ::: {.callout-tip icon=false}
@@ -990,7 +1004,10 @@ Considering how arbitrary the coding process was in this experiment, I believe t
 trustworthiness and coarseness of the data. In order to improve this, I use two independent coders blind to the hypothesis and introduce a new
 measurement system that required coders to rate design ideas on a scale from 1 ("Not at all similar") to 5 ("Nearly the same concept").
 In order to further reduce the coarseness of the data, I also change the experimental design to direct participants to "aim for
-at least 5 concepts" when designing. 
+at least 5 concepts" when designing. I beleive that this will help because the fluency (number of concepts that each participant came up
+with) in Phase 1 was very low (a median of 2 concepts per participants). This meant that participants' fixation scores were resting on only
+a couple judgements, making them very coarse (often either 0 or 1). The original experiment averaged 7.49 concepts. I think this will cause
+participants to come up with more design ideas, with will decrease the coarseness of their fixation score and make it more representative.
 
 ## Changes from Phase 1
 
