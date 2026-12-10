@@ -1020,15 +1020,6 @@ if (is.null(p2$scores)) {
 cat("\n")
 ```
 
-### Confirmatory analysis
-
-We performed a 2x2 ANOVA test in order to assess fixation across source and design problem. In the below table, we report the cell
-means and standard deviations across these variables. The main effect we were attempting to replicate, fixation source, saw no effect
-(F-value of 0.04 and p-value of 0.835). This is not consistent with the original experiment nor our Phase 1 replication, and
-indicates that this replication was not successful. Further, the factor of design problem found an effect in the same direction as the
-original, but this effect was not significant (F-value of 3.29 andp-value of 0.079). In Figure 3 we compare Cohen's d between the original
-experiment, phase 1, and phase 2. We use Cohen's d in this case because the raw differences use different fixation scales.
-
 ```{r}
 #| label: phase2-attention
 #| eval: !expr have_phase2
@@ -1058,6 +1049,16 @@ if (!is.null(rel)) {
   message("Too few concepts rated by both coders to compute agreement.")
 }
 ```
+
+### Confirmatory analysis
+
+We performed a 2x2 ANOVA test in order to assess fixation across source and design problem. In the below table, we report the cell
+means and standard deviations across these variables. The main effect we were attempting to replicate, fixation source, saw no effect
+(F-value of 0.04 and p-value of 0.835). This is not consistent with the original experiment nor our Phase 1 replication, and
+indicates that this replication was not successful. Further, the factor of design problem found an effect in the same direction as the
+original, but this effect was not significant (F-value of 3.29 andp-value of 0.079). In Figure 3 we compare Cohen's d between the original
+experiment, phase 1, and phase 2. We use Cohen's d in this case because the raw differences use different fixation scales.
+
 
 ```{r}
 #| label: phase2-confirmatory
